@@ -1,0 +1,67 @@
+.title {
+    opacity: 0.8;
+}
+
+div {
+    margin: 2px 2px 2px 2px;
+    height: 160px;
+    width: 1400px;
+}
+
+.container {
+    display: flex;
+}
+
+h3 {
+    color: white;
+}
+
+.box1 {
+    opacity: 1;
+    background-color: #ac321c;
+}
+
+.box2 {
+    opacity: 0.9;
+    background-color: #ac321c;
+}
+
+.box3 {
+    opacity: 0.8;
+    background-color: #ac321c;
+}
+
+.box4 {
+    opacity: 0.7;
+    background-color: #ac321c;
+}
+
+.box5 {
+    opacity: 0.6;
+    background-color: #ac321c;
+}
+
+.box6 {
+    opacity: 0.5;
+    background-color: #ac321c;
+}
+
+.box7 {
+    opacity: 0.4;
+    background-color: #ac321c;
+}
+
+.box8 {
+    opacity: 0.3;
+    background-color: #ac321c;
+}
+
+.box9 {
+    opacity: 0.2;
+    background-color: #ac321c;
+}
+
+.box10 {
+    opacity: 0.1;
+    background-color: #ac321c;
+}
